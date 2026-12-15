@@ -4,6 +4,8 @@
 ![rank](https://make.fun/badge/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7/miuoas47-gif/makefun-loaf-achieved-r5-20261215/rank.svg)
 ![reward](https://make.fun/badge/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7/miuoas47-gif/makefun-loaf-achieved-r5-20261215/reward.svg)
 
+[Bounty page on make.fun](https://make.fun/bounty/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7)
+
 A flour-dusted, one-eyed robot baker hoists its first gloriously lopsided
 sourdough overhead with both oven mitts — while its right foot skids away
 through a comedic burst of flour cloud. Warm bakery palette, bold readable
